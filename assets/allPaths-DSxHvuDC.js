@@ -1,0 +1,1 @@
+import{C as e,S as t}from"./NavigationBar-DSLBS-HO.js";import{t as n}from"./paths-BXOFGVa6.js";import{t as r}from"./paths--YD-nxv0.js";function i(i,a){let o=e(i);return a===t.STANDARD?n[o]:r[o]}export{i as getIconPaths};
