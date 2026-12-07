@@ -129,9 +129,9 @@
     "@babel/types" "^7.29.7"
 
 "@babel/runtime@^7.5.5", "@babel/runtime@^7.8.7":
-  version "7.29.16"
-  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.16.tgz#e91c6abc13849151d891fa8a422f44a2d30cc881"
-  integrity sha512-LKBjGopxrQE0aFucNL69OyyyF143MOWUULEOftU3oCgyD35Sy84UUpVnt/sNvTb7ZmCyALSt7om+fojlW35zYQ==
+  version "7.29.17"
+  resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.17.tgz#d29deab6ea554c2638814a861d4ecdb7bbe08acf"
+  integrity sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==
 
 "@babel/template@^7.29.7":
   version "7.29.7"
@@ -179,9 +179,9 @@
     tslib "~2.6.2"
 
 "@blueprintjs/core@^6.1.0":
-  version "6.23.3"
-  resolved "https://registry.yarnpkg.com/@blueprintjs/core/-/core-6.23.3.tgz#628657a447645a99b37e72a4563363ee8b159efe"
-  integrity sha512-A6sxpbH4ya+zxmvjP1YbULMeg+LyJuEE7EvkNK/FjJb6hd2ePRGBQjrnno5e/s6rtKp/MAI+JqCYvW0W6NEupw==
+  version "6.24.0"
+  resolved "https://registry.yarnpkg.com/@blueprintjs/core/-/core-6.24.0.tgz#8d99c305d730d907fa547b986b5bed6c415beeb6"
+  integrity sha512-3nQlo0jlTJl0hzLBjj6Xt8BZpZUXsXkQmy+BEoASzSD8uhi5psHXvF9Q3g/T3eOYYZVZ5c1h9js9kdJYJOu4+A==
   dependencies:
     "@blueprintjs/colors" "^5.1.16"
     "@blueprintjs/icons" "^6.17.0"
@@ -3555,9 +3555,9 @@ supports-preserve-symlinks-flag@^1.0.0:
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
 tabbable@^6.0.0:
-  version "6.5.2"
-  resolved "https://registry.yarnpkg.com/tabbable/-/tabbable-6.5.2.tgz#5ef16ebfc9bb600ecb48dfb0e699ebf067ffe97e"
-  integrity sha512-XgdnB1nGU6KU4VgMnZPaZCx7M1hBrLyEiZYau2G2gq9UT0d7d4FUBlNX7vvPlm/B1vk1PjrzJBx9Lbv4fsqS9g==
+  version "6.5.3"
+  resolved "https://registry.yarnpkg.com/tabbable/-/tabbable-6.5.3.tgz#215502868b0b88c573815e49d5a7debf11c20b07"
+  integrity sha512-j4SIctxVKG30ZFqT+NETm1f6NS5fiE6WGCXvwvwnUTKB1GptoRzY1oHbBroG2B7aAalbCOVwXZouUXqgbwnEAQ==
 
 tinyglobby@^0.2.14, tinyglobby@^0.2.15, tinyglobby@^0.2.17:
   version "0.2.17"
