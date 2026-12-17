@@ -32,7 +32,7 @@
     "vaul": "^1.1.2"
   },
   "devDependencies": {
-    "@types/node": "^24.2.1",
+    "@types/node": "^26.0.0",
     "@types/react": "^19.0.12",
     "@types/react-dom": "^19.0.4",
     "@vitejs/plugin-react": "^6.0.1",
