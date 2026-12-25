@@ -774,11 +774,11 @@
   integrity sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==
 
 "@szhsin/react-menu@^4.3.1":
-  version "4.5.2"
-  resolved "https://registry.yarnpkg.com/@szhsin/react-menu/-/react-menu-4.5.2.tgz#6c312985f35f4724bd92c1fcd7e979fbae84c965"
-  integrity sha512-VIfCFGq997iHhDBR5Wrgx5XqwzLQj0Lj1PQV9XSrT/ymvdI4GE/oAKx81dXWfeXiZgyXTicDCfeGrjlAzjoYlQ==
+  version "4.5.3"
+  resolved "https://registry.yarnpkg.com/@szhsin/react-menu/-/react-menu-4.5.3.tgz#c73e83bc7c5da1babde0a503f040ced286078828"
+  integrity sha512-/LMhw3sDPiiiX8BP8H4Cb22VuquP9LMuDV6jJa19+x9FyQKrcTd0nrhvgRolYkqSLw/UwG3y/34iRXFF+f73LQ==
   dependencies:
-    react-transition-state "^2.4.0"
+    react-transition-state "^2.4.2"
 
 "@ts-morph/bootstrap@^0.18.0":
   version "0.18.0"
@@ -3187,10 +3187,10 @@ react-transition-group@^4.4.5:
     loose-envify "^1.4.0"
     prop-types "^15.6.2"
 
-react-transition-state@^2.4.0:
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/react-transition-state/-/react-transition-state-2.4.0.tgz#5123eb8bbd194669c258d82fff4216e852595b37"
-  integrity sha512-d86g/nv4vsDBLBum8KSeb9S3aWDlptDQ4ydFvfCHk98ePFNILXq5Wu3tVgPXJrItxvMLtJ+XPjmGw0RmMyYMBg==
+react-transition-state@^2.4.2:
+  version "2.4.2"
+  resolved "https://registry.yarnpkg.com/react-transition-state/-/react-transition-state-2.4.2.tgz#beb7d3c49955150403b9eec9aeba644f69ce60ab"
+  integrity sha512-q6IKbL++JcTLmZUIHtVXuY/9ujluUvnZ9b0bKeXOhC9g66qInBv++fytT9s2XeoTAtVzmfBx8tGDoebVs8sO2A==
 
 react@^19.0.0:
   version "19.2.8"
